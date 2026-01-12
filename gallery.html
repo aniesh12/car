@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Taxico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <header class="">
+        <div class="header container d-flex justify-content-evenly align-items-center flex-wrap">
+            <!-- Left Section (Centered List) -->
+            <div class="flex-grow-1 d-flex justify-content-sm-center justify-content-xl-start">
+                <ul class="list-inline mb-0 d-none d-sm-flex">
+                    <li class="list-inline-item">
+                        <a href="#" class="text-decoration-none text-white">Email@gmail.com</a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a href="#" class="text-decoration-none text-white">+91 23456789</a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a href="#" class="text-decoration-none text-white">1234567890</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right Section (Message) -->
+            <div class="text-white text-center pe-4 d-md-none d-xl-block flex-shrink-1">
+                We Provide <span class="text-warning">The Best Service & Discounts</span> For You
+            </div>
+        </div>
+        <nav class="navbar   w-75 m-auto">
+            <div class="container-fluid" style="padding: 10px 50px;">
+                <a class="navbar-brand nav-img" href="#"><img src="./imgs/taxico-logo.webp" alt=""></a>
+                <div class="">
+                    <ul class="list-inline pt-3 d-none a-list d-lg-block">
+                        <li class="list-inline-item"><a class="text-decoration-none px-3" href="./home.html">Home</a>
+                        </li>
+                        <li class="list-inline-item"><a class="text-decoration-none px-3" href="./about.html">About</a>
+                        </li>
+                        <li class="list-inline-item"><a class="text-decoration-none px-3"
+                                href="./Service.html">Service</a></li>
+                        <li class="list-inline-item"><a class="text-decoration-none px-3 activate"
+                                href="./gallery.html">Gallery</a></li>
+                        <li class="list-inline-item"><a class="text-decoration-none px-3"
+                                href="./Contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+                <a href="" class="btn btn-warning py-3 d-none d-lg-block">let’s Ride now!</a>
+                <button class="navbar-toggler d-block d-lg-none" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <img src="./imgs/taxico-logo.webp" width="100" alt="">
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link" href="./home.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./about.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./Service.html">Service</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="./gallery.html">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="./Contact.html">Contact</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gallery">
+            <div class="container">
+                <h1 class="text-white">Our Gallery</h1>
+                <p class="text-white">Explore our fleet and moments from our journeys.</p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h6 class="text-warning fw-bold text-uppercase">Portfolio</h6>
+                    <h2 class="fw-bold">Our Latest Photo Gallery<span class="text-warning">.</span></h2>
+                    <p class="text-muted mx-auto" style="max-width: 700px;">
+                        Take a look at our premium vehicles and happy customers. We take pride in providing the best
+                        service.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Gallery Item 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="./imgs/calling-taxi.webp" alt="Calling Taxi" class="img-fluid rounded-4">
+                            <div class="overlay">
+                                <div class="text">
+                                    <h5>City Ride</h5>
+                                    <p>Convenient and fast</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="./imgs/female-traveler-trying-to-chatch-car.webp" alt="Traveler"
+                                class="img-fluid rounded-4">
+                            <div class="overlay">
+                                <div class="text">
+                                    <h5>Travel with Ease</h5>
+                                    <p>Safe and secure</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 3 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="./imgs/taxi-car-on-the-city-street.webp" alt="Taxi on Street"
+                                class="img-fluid rounded-4">
+                            <div class="overlay">
+                                <div class="text">
+                                    <h5>Urban Transport</h5>
+                                    <p>Always available</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 4 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="./imgs/taxi-sign-at-night.webp" alt="Taxi Sign" class="img-fluid rounded-4">
+                            <div class="overlay">
+                                <div class="text">
+                                    <h5>Night Service</h5>
+                                    <p>24/7 Availability</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="./imgs/taxi.webp" alt="Taxi" class="img-fluid rounded-4">
+                            <div class="overlay">
+                                <div class="text">
+                                    <h5>Premium Fleet</h5>
+                                    <p>Comfortable rides</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 6 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="gallery-item">
+                            <img src="./imgs/trip-travel-and-vacations-concept-woman.webp" alt="Vacation"
+                                class="img-fluid rounded-4">
+                            <div class="overlay">
+                                <div class="text">
+                                    <h5>Holiday Trips</h5>
+                                    <p>Enjoy your vacation</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call Section (Consistent with other pages) -->
+        <section class="call-section">
+            <p class="fw-semibold fs-5">Call 24-Hour Service Available</p>
+            <h2>Call Now & Book Your Taxi<br>For Your Next Ride.</h2>
+
+            <div class="call-number mt-3">
+                <i class="bi bi-telephone-fill"></i>
+            </div>
+            <span class="call-number-text">(021) 111 444 90</span>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section address">
+                <h3>Address</h3>
+                <p>Jl. Mordeka Raya No.738, Kuta,<br>Kabupaten Badung, Bali</p>
+                <p><i class="fas fa-envelope"></i> mail@company.com</p>
+            </div>
+
+            <div class="footer-section contact-info">
+                <h3>Contact</h3>
+                <p><i class="fas fa-phone"></i> (162) 8896-2220</p>
+                <p><i class="fas fa-clock"></i> Mon - Sat: 08:00 – 18:00</p>
+                <p><i class="fas fa-clock"></i> Sun: 09:00 – 18:00</p>
+            </div>
+
+            <div class="footer-section newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for the latest updates and offers.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email Address">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                © 2025 Taxico WordPress Theme powered by <strong>Guienverse</strong>
+            </div>
+            <div class="footer-links">
+                <span class="brand">Taxico</span>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms Condition</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
